@@ -1,0 +1,3 @@
+Welcome to the wordle-helper wiki!
+
+more to come...
