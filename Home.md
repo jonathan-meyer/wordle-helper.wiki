@@ -1,3 +1,3 @@
-Welcome to the wordle-helper wiki!
+# Help find words for today's Wordle.
 
 more to come...
