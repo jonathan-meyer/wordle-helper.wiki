@@ -1,3 +1,3 @@
-# Help find words for today's Wordle.
+### Help find words for today's Wordle.
 
 more to come...
